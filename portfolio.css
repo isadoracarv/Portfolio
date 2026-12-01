@@ -6,6 +6,12 @@
 body{
     background-color: #EDE4D4;
 }
+h3{
+    font-family: "Lato", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #73203C;
+}
 
 .secao-sobre{
     width: 100%;
@@ -76,7 +82,7 @@ body{
   
 }
 .conteudo-img{
-    width: 350px;
+    width: 550px;
     display: flex;
     justify-content: center;
     align-items: flex-end;
@@ -86,18 +92,72 @@ body{
     height: 500px;
 }
 
-.ferramentas, .tecnologias, .certificados, .atuacao{
+
+.certificados {
+  display: flex;
+  flex-direction: column; 
+  gap: 50px;              
+  margin: 100px;
+}
+.certificado {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+}
+.certificados-img img {
+  width: 250px;
+  height: 250px;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  margin-right: 80px;
+}
+.certificados-info{
+    margin: 100px 0px 100px 150px;
+}
+.area p,
+.certificados-info p{
+    font-family: "Lexend Exa", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 350;
+    font-style: normal;
+    color: black;
+}
+.certificados h2{
+    margin-left: 650px;
+}
+
+
+.ferramentas, .tecnologias, .atuacao, .projetos{
     margin-top: 100px;
     display: flex;
     align-items: center;
     flex-direction: column;
 }
-.ferramentas h2, .tecnologias h2, .certificados h2, .atuacao h2{
+.ferramentas h2, .tecnologias h2, .certificados h2, .atuacao h2, .projetos h2{
     color: #C49334;
     font-family: "Poppins", sans-serif;
     font-weight: 700;
     font-style: normal;
     font-size: 50px;
+}
+
+
+.atuacao{
+    display: flex;
+    align-items: center;
+}
+.area{
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #dfcba4;
+    width: 600px;
+    height: 70px;
+    border-radius: 15px;
+    margin-top: 20px;
+    box-shadow: 0px 4px 12px rgba(128, 119, 82, 0.15);
 }
 
 .icones{
@@ -108,14 +168,9 @@ body{
     margin-bottom: 30px;
     gap: 80px;
     margin-top: 100px;
-    grid-column: 1 / -1;
+
 }
 .icones h3{
-    font-family: "Lato", sans-serif;
-    font-weight: 700;
-    font-style: normal;
-    color: #73203C;
-    display: flex;
-    justify-content: center;
-}
 
+    display: flex;
+    justify-content: center;}
