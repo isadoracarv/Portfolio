@@ -3,6 +3,12 @@
     padding: 0;
     box-sizing: border-box;  
 }
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
 body{
     background-color: #EDE4D4;
 }
@@ -12,16 +18,49 @@ h3{
     font-style: normal;
     color: #73203C;
 }
+header a{
+    text-decoration: none;
+    color: #EDE4D4;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    font-weight: 900;
+}
+header a:hover{
+    color: #ccb895;
+}
+
+
+
+header button{
+    margin: 10px 0px 0px 10px;
+}
+.btn-sair{
+    background-color: #88674a;
+    border: 2px solid #836447;
+    color: black;
+    padding: 8px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.btn-sair:hover{
+    background-color: #6b5039;
+    border: 2px solid #EDE4D4;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+}
+
 
 .secao-sobre{
     width: 100%;
-    min-height: 70vh;
+    min-height: 55vh;
     display: flex;
     justify-content: flex-end;
     align-items: center;
-    padding-left: 150px;
+    padding-left: 200px;
 }
-
 .secao-sobre2{
     background-color: #73203C;
     width: 70%;
@@ -31,6 +70,7 @@ h3{
     align-items: flex-end;
     padding: 40px 20px;
     position: relative;
+    height: 500px;
 }
 
 .titulo{
@@ -41,7 +81,6 @@ h3{
 .titulo h1{
     line-height: 0.60;
     letter-spacing: 2px;
-    text-transform: uppercase;
     display: flex;
     flex-direction: column;
     font-family: "Poppins", sans-serif;
@@ -85,7 +124,6 @@ h3{
     width: 550px;
     display: flex;
     justify-content: center;
-    align-items: flex-end;
 }
 .conteudo-img img{
     margin-left: 200px;
@@ -93,42 +131,29 @@ h3{
 }
 
 
-.certificados {
-  display: flex;
-  flex-direction: column; 
-  gap: 50px;              
-  margin: 100px;
-}
+
+
 .certificado {
-  display: flex;
-  flex-direction: row;
-  gap: 24px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+    margin-top: 100px;
+
 }
-.certificados-img img {
-  width: 250px;
-  height: 250px;
-  height: auto;
-  display: block;
-  border-radius: 8px;
-  margin-right: 80px;
-}
-.certificados-info{
-    margin: 100px 0px 100px 150px;
-}
+
+
 .area p,
 .certificados-info p{
     font-family: "Lexend Exa", sans-serif;
-    font-optical-sizing: auto;
     font-weight: 350;
     font-style: normal;
     color: black;
 }
-.certificados h2{
-    margin-left: 650px;
-}
 
 
-.ferramentas, .tecnologias, .atuacao, .projetos{
+
+.ferramentas, .tecnologias, .atuacao, .projetos, .certificados{
     margin-top: 100px;
     display: flex;
     align-items: center;
@@ -139,8 +164,9 @@ h3{
     font-family: "Poppins", sans-serif;
     font-weight: 700;
     font-style: normal;
-    font-size: 50px;
+    font-size: 40px;
 }
+
 
 
 .atuacao{
@@ -160,6 +186,8 @@ h3{
     box-shadow: 0px 4px 12px rgba(128, 119, 82, 0.15);
 }
 
+
+
 .icones{
     width: 100%;
     display: flex;
@@ -171,6 +199,221 @@ h3{
 
 }
 .icones h3{
-
     display: flex;
-    justify-content: center;}
+    justify-content: center;
+}
+
+
+
+.projeto-card {
+  background-color: #63223b;
+  border-radius: 10px;
+  padding: 20px 50px 20px 50px;
+  width: 80%;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-top: 20px;
+}
+.projeto-img {
+  background-color: #f4f5f7;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.projeto-info {
+  flex: 1;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-family: "Lexend Exa", sans-serif;
+  font-style: normal;
+}
+.projeto-info p {
+  font-size: 15px;
+  line-height: 1.65;
+  color: #e6d5dc;
+  margin-bottom: 26px;
+}
+
+.projeto-ferramentas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+h4 {
+  background-color: #efefef;
+  color: #4a4a4a;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 18px;
+  border-radius: 50px;
+  letter-spacing: 0.5px;
+}
+.btn-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #efefef;
+  color: #4a4a4a;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 12px 26px;
+  border-radius: 50px;
+}
+.btn-link:hover {
+  background-color: rgb(214, 214, 214);
+}
+
+
+
+footer{
+    background-color: #cfc8bc;
+    color: #6D6D6D;
+    width: 100%;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-family: "Lexend Exa", sans-serif;
+    font-style: normal;
+    letter-spacing: 0.39px;
+    line-height: 30px;
+    margin-top: 50px;
+}
+
+
+
+/*RESPONSIVIDADE (TABLETS)*/
+@media screen and (max-width: 1024px) {
+    .secao-sobre {
+        padding-left: 20px;
+        justify-content: center;
+    }
+
+    .secao-sobre2 {
+        width: 90%;
+        height: auto;
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 20px;
+        border-radius: 35px;
+    }
+
+    .titulo {
+        position: static;
+        text-align: center;
+        margin-bottom: 20px;
+        left: auto;
+        top: auto;
+    }
+
+    .titulo h1 {
+        font-size: 50px;
+    }
+
+    .linha-1, .linha-2 {
+        font-size: 50px;
+    }
+
+    .nome {
+        font-size: 28px;
+        letter-spacing: 5px;
+    }
+
+    .conteudo-texto {
+        max-width: 100%;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .conteudo-img {
+        width: 100%;
+    }
+
+    .conteudo-img img {
+        height: auto;
+        max-width: 100%;
+    }
+
+    .certificados {
+        flex-direction: column;
+        align-items: center;
+        margin: 40px 20px;
+        gap: 30px;
+    }
+
+    .certificados h2 {
+        text-align: center;
+    }
+
+    .icones {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .projeto-card {
+        width: 90%;
+        flex-direction: column;
+        padding: 20px;
+    }
+}
+
+/*RESPONSIVIDADE (CELULARES) */
+@media screen and (max-width: 768px) {
+    .linha-1, .linha-2 {
+        font-size: 36px;
+    }
+
+    .nome {
+        font-size: 22px;
+        letter-spacing: 3px;
+    }
+
+    .conteudo-texto p {
+        font-size: 14px;
+    }
+
+    .ferramentas h2, 
+    .tecnologias h2, 
+    .certificados h2, 
+    .atuacao h2, 
+    .projetos h2 {
+        font-size: 26px;
+        text-align: center;
+        padding: 0 15px;
+    }
+
+    .area {
+        width: 90%;
+        height: auto;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .icones {
+        gap: 20px;
+    }
+
+    .projeto-card {
+        width: 95%;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    .projeto-info p {
+        font-size: 13px;
+    }
+
+    .certificados-img img {
+        width: 100%;
+        max-width: 200px;
+        height: auto;
+    }
+}
