@@ -341,7 +341,6 @@ footer {
         width: 280px;
     }
 
-    /* Títulos das seções */
     .ferramentas h2,
     .tecnologias h2,
     .certificados h2,
@@ -352,7 +351,6 @@ footer {
         padding: 0 20px;
     }
 
-    /* Certificados */
     .certificado {
         flex-direction: column;
         margin-top: 50px;
@@ -365,7 +363,6 @@ footer {
         margin-bottom: 30px;
     }
 
-    /* Ferramentas e Tecnologias */
     .icones {
         flex-wrap: wrap;
         gap: 40px;
@@ -373,7 +370,6 @@ footer {
         padding: 0 20px;
     }
 
-    /* Áreas de Atuação */
     .area {
         width: 85%;
         height: auto;
@@ -381,7 +377,6 @@ footer {
         text-align: center;
     }
 
-    /* Cards de Projetos */
     .projeto-card {
         flex-direction: column;
         width: 88%;
@@ -395,11 +390,10 @@ footer {
     }
 }
 
-/* =========================================
-   CELULAR (Telas até 600px)
-   ========================================= */
+/*CELULAR (Telas até 600px)*/
+
 @media (max-width: 600px) {
-    /* Espaçamento geral entre seções */
+
     .ferramentas,
     .tecnologias,
     .atuacao,
@@ -408,7 +402,7 @@ footer {
         margin-top: 60px;
     }
 
-    /* Seção Sobre */
+
     .secao-sobre {
         padding: 30px 20px;
         gap: 24px;
@@ -434,7 +428,7 @@ footer {
         width: 220px;
     }
 
-    /* Títulos das seções */
+
     .ferramentas h2,
     .tecnologias h2,
     .certificados h2,
@@ -443,7 +437,7 @@ footer {
         font-size: 24px;
     }
 
-    /* Certificados */
+
     .certificado {
         padding: 0 20px;
         margin-top: 35px;
@@ -453,7 +447,7 @@ footer {
         font-size: 14px;
     }
 
-    /* Ícones em grade de 2 colunas no celular */
+
     .icones {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
@@ -472,7 +466,7 @@ footer {
         font-size: 15px;
     }
 
-    /* Áreas de Atuação */
+
     .area {
         width: 90%;
         padding: 15px;
@@ -487,7 +481,6 @@ footer {
         font-size: 13px;
     }
 
-    /* Projetos */
     .projeto-card {
         width: 92%;
         padding: 18px;
