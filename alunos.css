@@ -136,7 +136,7 @@ form{
     font-size: 20px;
 }
 
-.nome, .sobre, .area, .tecnologias, .habilidades, .ferramentas{
+.nome, .email, .cpf{
     padding: 0 0 20px 0;
     color: #4A3B32;
     font-family: "Lora", serif;
